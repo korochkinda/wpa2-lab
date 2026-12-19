@@ -32,21 +32,21 @@ WPA/WPA2-Personal (PMKID/EAPOL) — лабораторная работа №2
 Команды для запуска
 
 PMKID-сценарий (WPA*01)
- 1. Сгенерировать тестовые данные
+ 1. Сгенерировать тестовые данные:
 python3 generator.py --mode pmkid --wordlist-size 100000 --seed 42
 
-2. Проверить своим чекером с замером времени
+2. Проверить своим чекером с замером времени:
 time python3 checker.py test.hc22000 pass.txt
 
-3. Проверить через hashcat
+3. Проверить через hashcat:
 time hashcat -m 22000 -a 0 --potfile-disable test.hc22000 pass.txt
 
 EAPOL-сценарий (WPA*02)
-1. Сгенерировать тестовые данные
+1. Сгенерировать тестовые данные:
 python3 generator.py --mode eapol --wordlist-size 100000 --seed 42
 
-2. Проверить своим чекером
+2. Проверить своим чекером:
 time python3 checker.py test.hc22000 pass.txt
 
-3. Проверить через hashcat
+3. Проверить через hashcat:
 time hashcat -m 22000 -a 0 --potfile-disable test.hc22000 pass.txt
